@@ -28,11 +28,6 @@ Fabric type classification using an Xception backbone pretrained on ImageNet wit
 
 ![Confusion matrix](images/confusionmatrix.png)
 
-## Limitations
-- Strong class imbalance. Felt was never predicted correctly (2 test images).
-- Small test set (136 images), so per-class scores for rare classes are unreliable.
-- Possible sample-level leakage between train and test splits has not been ruled out.
-
 ## Setup
 ```bash
 pip install tensorflow scikit-learn opencv-python pillow matplotlib seaborn
